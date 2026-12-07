@@ -1,0 +1,19 @@
+{
+  "name": "blog-management-backend",
+  "version": "1.0.0",
+  "description": "Modular Express.js REST API with MySQL integration for the Blog Management Application",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.0.0",
+    "mysql2": "^3.12.0"
+  }
+}

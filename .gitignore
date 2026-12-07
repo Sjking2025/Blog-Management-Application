@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+frontend/.next/
+frontend/out/
+
+# Environment variables
+.env
+.env.local
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Logs and OS artifacts
+*.log
+*.tsbuildinfo
+frontend/next-env.d.ts
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# User-uploaded images (keep directory placeholder and sample seed assets)
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/uploads/sample-*.svg
